@@ -1,0 +1,234 @@
+{
+  "users": [
+    {
+      "email": "1111111111",
+      "password": "111111111111"
+    },
+    {
+      "email": "skibiditoilet",
+      "password": "1234567890"
+    },
+    {
+      "email": "lalalalala",
+      "password": "zaq1@WSX2q"
+    },
+    {
+      "email": "4242354235235",
+      "password": "252526153de"
+    },
+    {
+      "email": "qwertyuiop",
+      "password": "qwertyuiop"
+    },
+    {
+      "email": "nnnnnnnnnn",
+      "password": "1234567890"
+    },
+    {
+      "email": "mnbvcxzasf",
+      "password": "jakdarek123"
+    },
+    {
+      "email": "wiktor.sawicki@gmail.com",
+      "password": "AlaMaKota1234",
+      "role": "admin"
+    },
+    {
+      "email": "admin@example.com",
+      "password": "admin123",
+      "role": "admin",
+      "cart": []
+    },
+    {
+      "email": "jan.kum@lala.pl",
+      "password": "SiaraWojtek123",
+      "cart": [
+        {
+          "id": "5ea0860429790ae50c4ff1be",
+          "category": "DESKTOP",
+          "name": "Telpod",
+          "image": "desktop2.jpg",
+          "price": 596,
+          "rate": 3.41,
+          "ratesNumber": 64,
+          "ratingOption": true,
+          "shortDescription": "Irure ut ea est non cupidatat.",
+          "description": "Pariatur do non enim veniam enim velit. Minim minim quis ut tempor ad tempor ipsum qui dolor in duis dolor ex. Sit aute ullamco nisi qui. Laborum reprehenderit laboris velit et enim commodo nisi quis.",
+          "specification": {
+            "size": "1358.19 x 901.35 x 37.14",
+            "weight": "2448.7 g",
+            "battery": "5223 mAh",
+            "colors": [
+              "white",
+              "black"
+            ]
+          },
+          "features": [
+            {
+              "name": "Talendula",
+              "description": "Culpa sit cillum labore voluptate occaecat adipisicing amet laborum qui. Tempor labore quis occaecat laborum reprehenderit consequat qui.",
+              "photo": "desktop2.jpg"
+            }
+          ],
+          "comments": [],
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "email": "adam@lala.pl",
+      "password": "zaq1@WSX12",
+      "cart": [
+        {
+          "id": "5ea086bf51b835aacc30d9fd",
+          "category": "TABLET",
+          "name": "Buzzworks",
+          "image": "tablet3.jpg",
+          "price": 797,
+          "rate": 4.83,
+          "ratesNumber": 98,
+          "shortDescription": "Laborum magna voluptate laborum laboris in velit esse esse voluptate excepteur fugiat non sunt ipsum.",
+          "description": "Reprehenderit et fugiat ex laborum consectetur. Culpa sit do esse commodo minim velit laboris et. Pariatur exercitation est tempor amet ullamco Lorem velit nulla aute. Nulla ullamco voluptate laboris est Lorem reprehenderit labore excepteur dolor reprehenderit irure.",
+          "specification": {
+            "size": "1626.32 x 752.16 x 37.23",
+            "weight": "3610.3 g",
+            "battery": "4806 mAh",
+            "colors": [
+              "white",
+              "black"
+            ]
+          },
+          "features": [
+            {
+              "name": "Voipa",
+              "description": "Dolore cupidatat esse Lorem aliquip dolor. Exercitation aliqua do velit laboris velit sit mollit incididunt reprehenderit pariatur exercitation ullamco aliqua voluptate.",
+              "photo": "tablet3.jpg"
+            }
+          ],
+          "comments": [
+            {
+              "id": "5ea086bf9e290c174d50d6c5",
+              "user": "Buchanan",
+              "message": "Ullamco non pariatur aliqua cupidatat id irure magna deserunt cillum incididunt sit adipisicing anim enim."
+            },
+            {
+              "id": "5ea086bf8f4e129f9047f545",
+              "user": "Jolene",
+              "message": "Eu aliquip minim irure pariatur consectetur sint et."
+            },
+            {
+              "id": "5ea086bf1c48c5236f3f89c0",
+              "user": "Ora",
+              "message": "Minim adipisicing adipisicing sunt proident tempor sunt veniam cillum."
+            },
+            {
+              "id": "5ea086bf1462a1058f083b0a",
+              "user": "Petty",
+              "message": "Velit esse ipsum reprehenderit deserunt ullamco eu nostrud esse et occaecat officia velit nulla."
+            }
+          ],
+          "quantity": 2
+        }
+      ]
+    },
+    {
+      "email": "jan.kum@1111.lol",
+      "password": "1234567890"
+    },
+    {
+      "email": "123@na.na",
+      "password": "zaq1@WSX12"
+    },
+    {
+      "email": "jkum@gmail.com",
+      "password": "zaq1@WSX12",
+      "cart": [
+        {
+          "id": "5ea086bff90b58490bbd699d",
+          "category": "TABLET",
+          "name": "Baluba",
+          "image": "tablet3.jpg",
+          "price": 820,
+          "rate": 2.74,
+          "ratesNumber": 29,
+          "shortDescription": "Eiusmod ut deserunt anim et laborum culpa commodo sunt sit pariatur officia enim non.",
+          "description": "Sit consectetur reprehenderit labore voluptate ad sint cillum sit eu incididunt. Velit sint occaecat sunt incididunt proident ex laborum et sunt laboris. Commodo voluptate veniam aliquip exercitation. Cupidatat in esse adipisicing aliqua.",
+          "specification": {
+            "size": "1307.94 x 504 x 5.68",
+            "weight": "2029.8 g",
+            "battery": "3407 mAh",
+            "colors": [
+              "white",
+              "black"
+            ]
+          },
+          "features": [
+            {
+              "name": "Isoswitch",
+              "description": "Amet do ipsum ut quis labore tempor consequat esse ad consectetur minim minim sit exercitation. Nisi velit aliquip tempor aute et nisi non.",
+              "photo": "tablet1.jpg"
+            }
+          ],
+          "comments": [
+            {
+              "id": "5ea086bfed94854a70f55ae5",
+              "user": "Shari",
+              "message": "Sit anim aute minim occaecat in in consectetur minim nostrud ipsum."
+            },
+            {
+              "id": "5ea086bf7f631e43f824d362",
+              "user": "Mathis",
+              "message": "Anim sunt aliqua elit consectetur tempor amet anim elit consectetur ullamco in."
+            },
+            {
+              "id": "5ea086bff8d9c6adcbe85167",
+              "user": "Dale",
+              "message": "Esse enim reprehenderit nostrud velit laborum velit irure."
+            },
+            {
+              "id": "5ea086bf508bdea9128180e9",
+              "user": "Faye",
+              "message": "Aliquip mollit consequat laborum anim pariatur nulla exercitation enim velit sint excepteur minim."
+            }
+          ],
+          "quantity": 2
+        },
+        {
+          "id": "5ea0862da19f5884d8dc29f6",
+          "category": "LAPTOP",
+          "name": "Austex",
+          "image": "laptop2.jpg",
+          "price": 1873,
+          "rate": 3.66,
+          "ratesNumber": 141,
+          "shortDescription": "Non esse ea minim quis officia elit nulla consequat velit proident duis ad.",
+          "description": "Minim et esse officia exercitation adipisicing cupidatat. Enim aute sunt culpa veniam nulla consequat laborum deserunt. Magna est consequat quis excepteur anim labore mollit exercitation magna in mollit anim. Elit aute ea anim elit labore dolor dolor.",
+          "specification": {
+            "size": "1691.46 x 818.1 x 19.18",
+            "weight": "2902.3 g",
+            "battery": "5226 mAh",
+            "colors": [
+              "white",
+              "black"
+            ]
+          },
+          "features": [
+            {
+              "name": "Optique",
+              "description": "Voluptate exercitation minim consequat labore ut. Et reprehenderit elit officia aliqua esse id magna nostrud sint.",
+              "photo": "laptop2.jpg"
+            }
+          ],
+          "comments": [
+            {
+              "id": "5ea0862df7d00cdee8b4a1d8",
+              "user": "Peterson",
+              "message": "Tempor anim ipsum cupidatat tempor dolore consectetur cillum pariatur in cupidatat irure."
+            }
+          ],
+          "quantity": 3
+        }
+      ]
+    }
+  ]
+}
